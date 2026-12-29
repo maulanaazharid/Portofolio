@@ -140,17 +140,16 @@ input, textarea { font-family:inherit; }
 .hamburger.active .bar:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
 
 /* ================================================================
-   5. HERO  — KEY FIX: hero-inner adalah flex row
+   5. HERO  — KEY FIX: hero-inner responsif tanpa !important
    ================================================================ */
 .hero {
-  /* Tinggi layar penuh, posisi relative untuk tombol scroll-down */
-  min-height: auto;
+  min-height: 100vh;
   position: relative;
   overflow: hidden;
   display: flex;
-  flex-direction: column;        /* kolom: inner + scroll-down */
+  flex-direction: column;
   justify-content: center;
-  padding-top: 100px;/* tinggi navbar */
+  padding-top: 100px;
   padding-bottom: 60px;
 }
 
@@ -160,13 +159,13 @@ input, textarea { font-family:inherit; }
 .blob-1 { width:600px; height:600px; background:var(--primary); top:-200px; right:-100px; }
 .blob-2 { width:400px; height:400px; background:#1a3a6e; bottom:-100px; left:-100px; }
 
-/* INNER: teks kiri, foto kanan — flex row */
+/* INNER: teks kiri, foto kanan — flex row di desktop */
 .hero-inner {
-  display: flex !important;
-  flex-direction: row !important;
+  display: flex;
+  flex-direction: row;
   align-items: center;
-  justify-content: center !important;
-  gap: 20px !important;
+  justify-content: space-between;
+  gap: 40px;
   max-width: 1200px;
   width: 100%;
   margin: 0 auto;
@@ -187,7 +186,6 @@ input, textarea { font-family:inherit; }
 .hero-tagline {
   font-size:clamp(1rem,2.5vw,1.35rem); color:var(--text-sec);
   margin-bottom:18px; display:flex;
-  padding-left: 125px;
   align-items:center; gap:6px; flex-wrap:wrap;
 }
 .typing-text { color:var(--primary); font-weight:600; }
@@ -295,8 +293,6 @@ input, textarea { font-family:inherit; }
 /* ================================================================
    8. SKILLS — Box style (ikon + nama)
    ================================================================ */
-
-/* Grid wrapper; kolom kiri mengambil full width karena kanan disembunyikan */
 .skills-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -305,7 +301,6 @@ input, textarea { font-family:inherit; }
 }
 .skills-column { display: flex; flex-direction: column; gap: 16px; }
 
-/* Kartu skill box */
 .skill-box {
   display: flex;
   flex-direction: column;
@@ -327,7 +322,6 @@ input, textarea { font-family:inherit; }
   background: var(--bg-card);
 }
 
-/* Ikon besar di dalam box */
 .skill-box-icon {
   width: 56px;
   height: 56px;
@@ -347,7 +341,6 @@ input, textarea { font-family:inherit; }
   border-color: var(--primary);
 }
 
-/* Nama skill di bawah ikon */
 .skill-box-name {
   font-size: .85rem;
   font-weight: 600;
@@ -597,7 +590,6 @@ input, textarea { font-family:inherit; }
    17. RESPONSIVE — TABLET ≤1024px
    ================================================================ */
 @media (max-width:1024px) {
-  /* Hero: teks atas, foto bawah (tapi masih di tengah) */
   .hero-inner {
     flex-direction:column;
     text-align:center;
@@ -606,7 +598,7 @@ input, textarea { font-family:inherit; }
     gap:40px;
   }
   .hero-content { max-width:600px; }
-  .hero-buttons, .hero-socials { justify-content:center; }
+  .hero-tagline, .hero-buttons, .hero-socials { justify-content:center; }
   .hero-desc { margin-left:auto; margin-right:auto; }
   .profile-frame { width:240px; height:240px; }
 
@@ -627,7 +619,6 @@ input, textarea { font-family:inherit; }
    18. RESPONSIVE — MOBILE ≤768px
    ================================================================ */
 @media (max-width:768px) {
-  /* Nav menu slide dari kanan */
   .nav-menu {
     position:fixed; top:0; right:-100%; width:80%; max-width:280px;
     height:100vh; background:var(--bg-card); flex-direction:column;
@@ -644,7 +635,6 @@ input, textarea { font-family:inherit; }
   .portfolio-grid{ grid-template-columns:1fr; }
   .certificates-grid { grid-template-columns:1fr; }
 
-  /* Timeline single column */
   .timeline::before    { left:14px; }
   .timeline-item,
   .timeline-item:nth-child(even) { left:0; width:100%; padding-left:44px; padding-right:0; text-align:left; }
@@ -674,35 +664,3 @@ input, textarea { font-family:inherit; }
 ::-webkit-scrollbar-track { background:var(--bg); }
 ::-webkit-scrollbar-thumb { background:var(--primary); border-radius:3px; }
 ::selection               { background:var(--primary); color:#fff; }
-
-.desktop-notice {
-  display: none;
-  background: var(--primary);
-  color: #fff;
-  text-align: center;
-  padding: 10px 16px;
-  font-size: .83rem;
-  gap: 8px;
-  align-items: center;
-  justify-content: center;
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 9999;
-}
-
-.desktop-notice button {
-  background: none;
-  border: none;
-  color: #fff;
-  margin-left: 10px;
-  cursor: pointer;
-}
-
-/* Hanya tampil di HP */
-@media (max-width: 768px) {
-  .desktop-notice {
-    display: flex;
-  }
-}

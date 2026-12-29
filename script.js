@@ -1,62 +1,53 @@
-  /* ================================================================
+/* ================================================================
    PORTOFOLIO - SCRIPT.JS
    Berisi semua data + logika interaksi website
    ================================================================ */
 
 /* ================================================================
    DATA: Teks animasi ketik di Hero
-   UBAH: Ganti atau tambah teks sesuai profil kamu
    ================================================================ */
 const typingTexts = [
   "Basic Python Programmer",
   "Cyber Security Learner",
   "Basic C++ Programmer",
-  "Online sales",
+  "Online Sales",
   "Content Creator",
   "Freelancer"
 ];
 
 /* ================================================================
    DATA: Skill Box
-   UBAH: Tambah atau hapus { name, icon } sesuai skill kamu
-   Cari ikon di: https://fontawesome.com/icons
    ================================================================ */
 const skillsData = [
-  { name:"HTML (Basic)",        icon:"fab fa-html5"         },
-  { name:"Css (Basic)",        icon:"fab fa-css3-alt"         },
-  { name:"Python (Basic)",            icon:"fab fa-python"        },
-  { name:"C++ (Basic)", icon:"devicon-cplusplus-plain colored" },
-  { name:"Website Deployment", icon:"fab fa-dev" },
-  { name:"Problem Solving", icon:"fas fa-brain" },
-  { name:"Customer Service", icon:"fas fa-headset" },
-  { name:"GitHub",      icon:"fab fa-git-alt"       },
-  { name:"Digital Content Creation",     icon:"fas fa-film"          },
-  { name:"Basic UI/UX Design", icon:"fab fa-figma"         },
-  { name:"Basic Cyber Security",    icon:"fas fa-shield-alt"    }
+  { name:"HTML (Basic)",              icon:"fab fa-html5" },
+  { name:"CSS (Basic)",               icon:"fab fa-css3-alt" },
+  { name:"Python (Basic)",            icon:"fab fa-python" },
+  { name:"C++ (Basic)",               icon:"devicon-cplusplus-plain colored" },
+  { name:"Website Deployment",        icon:"fab fa-dev" },
+  { name:"Problem Solving",           icon:"fas fa-brain" },
+  { name:"Customer Service",          icon:"fas fa-headset" },
+  { name:"GitHub",                    icon:"fab fa-git-alt" },
+  { name:"Digital Content Creation",  icon:"fas fa-film" },
+  { name:"Basic UI/UX Design",        icon:"fab fa-figma" },
+  { name:"Basic Cyber Security",      icon:"fas fa-shield-alt" }
 ];
 
 /* ================================================================
    DATA: Tools & Teknologi
    ================================================================ */
 const toolsData = [
-  { name:"ACode",    icon:"fab fa-autoprefixer"        },
-  { name:"GitHub",     icon:"fab fa-github"      },
-  { name:"Linux",             icon:"fab fa-linux"         },
-  { name:"YouTube",    icon:"fab fa-youtube"     },
-  { name:"Canva",      icon:"fas fa-palette"     },
-  { name:"Codepen",  icon:"fab fa-codepen"   },
- { name:"ZArchiever",  icon:"fas fa-file"   },
-  { name:"Apktool M",  icon:"fab fa-android"  }
+  { name:"Acode",      icon:"fab fa-autoprefixer" },
+  { name:"GitHub",     icon:"fab fa-github" },
+  { name:"Linux",      icon:"fab fa-linux" },
+  { name:"YouTube",    icon:"fab fa-youtube" },
+  { name:"Canva",      icon:"fas fa-palette" },
+  { name:"CodePen",    icon:"fab fa-codepen" },
+  { name:"ZArchiver",  icon:"fas fa-file" },
+  { name:"Apktool M",  icon:"fab fa-android" }
 ];
 
 /* ================================================================
    DATA: Project Portofolio
-   UBAH: Tambah objek baru untuk menambah project
-   
-   category yang tersedia:
-   "Website" | "Python" | "Cyber Security" | "YouTube" |
-   "Freelance" | "Sertifikat" | "Lainnya"
-   (Atau tambah kategori baru — tombol filter otomatis muncul)
    ================================================================ */
 const projects = [
   {
@@ -66,19 +57,19 @@ const projects = [
     category:"Website",
     demo:"https://netraverse-shop.vercel.app/", source:"#"
   },
-    {
-    title:"XAUUSD AI Trading analysis",
+  {
+    title:"XAUUSD AI Trading Analysis",
     image:"assets/tradebot.jpg",
     description:"Bot Telegram AI untuk analisis XAUUSD dengan indikator teknikal dan berita fundamental, lengkap dengan rekomendasi trading.",
     category:"Bot",
-    demo:"https://github.com/maulanaazharid/xau-ai", source:"#"
+    demo:"https://github.com/maulanaazharid/xau-ai", source:"https://github.com/maulanaazharid/xau-ai"
   },
   {
     title:"Website Portofolio Pribadi",
     image:"assets/web-porto.jpg",
     description:"Website portofolio responsif untuk menampilkan profil, keterampilan, proyek, dan pengalaman secara profesional.",
     category:"Website",
-    demo:"#", source:"#"
+    demo:"#", source:"https://github.com/maulanaazharid/Portofolio"
   },
   {
     title:"Simulasi Tata Surya",
@@ -104,7 +95,7 @@ const projects = [
   {
     title:"Transaksi Penjualan Online",
     image:"assets/penjualan.jpg",
-    description:"Mengelola penjualan berbagai macam item, langganan, dan jasa game online secara mandiri melalui berbagai platform media sosial. Berhasil menangani lebih dari 700 transaksi pelanggan, termasuk komunikasi pelanggan, dan pemrosesan pesanan.",
+    description:"Mengelola penjualan berbagai macam item, langganan, dan jasa game online secara mandiri melalui berbagai platform media sosial. Berhasil menangani lebih dari 700 transaksi pelanggan, termasuk komunikasi pelanggan dan pemrosesan pesanan.",
     category:"Lainnya",
     demo:"", source:"#"
   }
@@ -112,7 +103,6 @@ const projects = [
 
 /* ================================================================
    DATA: Sertifikat
-   UBAH: Tambah objek baru untuk menambah sertifikat
    ================================================================ */
 const certificates = [
   {
@@ -142,7 +132,7 @@ const certificates = [
   {
     title:"Introduction to Python",
     issuer:"SoloLearn",
-    date:"juni 2025",
+    date:"Juni 2025",
     image:"assets/python.jpg"
   },
   {
@@ -171,7 +161,7 @@ const certificates = [
   },
   {
     title:"Penghargaan Peringkat 1 Akademik",
-    issuer:"Total 20 Semerter",
+    issuer:"Total 20 Semester",
     date:"2014-2026",
     image:"assets/peringkat1.jpg"
   },
@@ -199,7 +189,7 @@ const experience = [
     year:"2023 - Sekarang",
     title:"Content Creator",
     place:"YouTube Shorts - Channel Ravenshade MLBB",
-    description:"Membuat dan mengelola konten digital dengan lebih dari 100 video yang telah dipublikasikan dan tan total penayangan mencapai sekitar 1.000.000 lebih.",
+    description:"Membuat dan mengelola konten digital dengan lebih dari 100 video yang telah dipublikasikan dan total penayangan mencapai sekitar 1.000.000 lebih.",
     type:"work"
   },
   {
@@ -220,8 +210,8 @@ const experience = [
     year:"2023 – 2025",
     title:"Anggota OSIS Bidang Keamanan",
     place:"SMA Negeri 1 Anjir Muara",
-    description:"aktif membantu dan berpartisipasi dalam berbagai kegiatan organisasi.",
-    type:"education"
+    description:"Aktif membantu dan berpartisipasi dalam berbagai kegiatan organisasi.",
+    type:"work"
   },
   {
     year:"2021 – 2026",
@@ -235,7 +225,7 @@ const experience = [
     title:"SMAN 1 Anjir Muara",
     place:"Kurikulum Merdeka",
     description:"Lulusan SMA dengan fokus pada Matematika Lanjutan, Bahasa Inggris Lanjutan, dan Kimia.",
-    type:"work"
+    type:"education"
   }
 ];
 
@@ -272,15 +262,12 @@ function typeEffect() {
 
 /* --- Render Skill Boxes (ikon + nama, tanpa progress bar) --- */
 function renderSkills() {
-  // Gunakan satu grid khusus untuk box skill
   const container = document.getElementById("skills-left");
   const right     = document.getElementById("skills-right");
   if (!container) return;
 
-  // Sembunyikan kolom kanan karena kita pakai grid sendiri
   if (right) right.style.display = "none";
 
-  // Ubah kolom kiri jadi full-width grid
   container.style.cssText = "display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:16px;width:100%;grid-column:1/-1";
 
   skillsData.forEach(s => {
@@ -357,7 +344,7 @@ function renderProjects(filter = "Semua") {
         <img src="${p.image}" alt="${p.title}" class="project-img" loading="lazy" />
         <div class="project-overlay">
           ${p.demo && p.demo !== "#" ? `<a href="${p.demo}"   class="overlay-btn" target="_blank" title="Demo"><i class="fas fa-external-link-alt"></i></a>` : ""}
-          ${p.source !== "#" ? `<a href="${p.source}" class="overlay-btn" target="_blank" title="Source"><i class="fab fa-github"></i></a>` : ""}
+          ${p.source && p.source !== "#" ? `<a href="${p.source}" class="overlay-btn" target="_blank" title="Source"><i class="fab fa-github"></i></a>` : ""}
         </div>
       </div>
       <div class="project-content">
@@ -365,12 +352,12 @@ function renderProjects(filter = "Semua") {
         <h3 class="project-title">${p.title}</h3>
         <p class="project-desc">${p.description}</p>
         <div class="project-actions">
-  ${p.demo ? `
-    <a href="${p.demo}" class="project-btn project-btn-demo" ${p.demo !== "#" ? 'target="_blank"' : ""}>
-      <i class="fas fa-eye"></i> Check
-    </a>
-  ` : ""}
-</div>
+          ${p.demo ? `
+            <a href="${p.demo}" class="project-btn project-btn-demo" ${p.demo !== "#" ? 'target="_blank"' : ""}>
+              <i class="fas fa-eye"></i> Check
+            </a>
+          ` : ""}
+        </div>
       </div>`;
     grid.appendChild(card);
   });
@@ -437,16 +424,21 @@ function renderTimeline() {
   });
 }
 
-/* --- Animasi Counter Statistik --- */
+/* --- Animasi Counter Statistik (fix suffix '+') --- */
 function animateCounters() {
   document.querySelectorAll(".stat-number").forEach(counter => {
-    const target = parseInt(counter.getAttribute("data-target"));
+    const target = parseInt(counter.getAttribute("data-target"), 10);
+    const suffix = counter.getAttribute("data-suffix") || "";
     const step   = target / (1500 / 16);
     let cur = 0;
     const timer = setInterval(() => {
       cur += step;
-      if (cur >= target) { counter.textContent = target; clearInterval(timer); }
-      else counter.textContent = Math.floor(cur);
+      if (cur >= target) {
+        counter.textContent = target + suffix;
+        clearInterval(timer);
+      } else {
+        counter.textContent = Math.floor(cur) + suffix;
+      }
     }, 16);
   });
 }
@@ -540,7 +532,6 @@ function initBackToTop() {
 /* --- Dark / Light Mode --- */
 function initThemeToggle() {
   const btn  = document.getElementById("theme-toggle");
-  const icon = document.getElementById("theme-icon");
   const html = document.documentElement;
   if (!btn) return;
   const saved = localStorage.getItem("theme") || "dark";
@@ -575,17 +566,20 @@ function closeModal() {
 }
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
 
-/* --- Form → WhatsApp ---
-   UBAH: Ganti nomor WA di bawah ini
-   ================================================================ */
+/* --- Form → WhatsApp --- */
 function sendMessage() {
   const name    = document.getElementById("name")?.value.trim();
   const email   = document.getElementById("email")?.value.trim();
   const subject = document.getElementById("subject")?.value.trim();
   const message = document.getElementById("message")?.value.trim();
   if (!name || !email || !message) { alert("Isi nama, email, dan pesan dulu ya!"); return; }
-  const wa = `62882020255414`; // UBAH nomor WhatsApp kamu
-  const txt = encodeURIComponent(`Halo! Saya ${name} (${email}).\n\nSubjek: ${subject}\n\nPesan:\n${message}`);
+  const wa = `62882020255414`;
+  const txt = encodeURIComponent(`Halo! Saya ${name} (${email}).
+
+Subjek: ${subject}
+
+Pesan:
+${message}`);
   window.open(`https://wa.me/${wa}?text=${txt}`, "_blank");
   const ok = document.getElementById("form-success");
   if (ok) { ok.style.display = "flex"; setTimeout(() => ok.style.display = "none", 5000); }

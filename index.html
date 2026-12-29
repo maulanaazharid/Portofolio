@@ -20,15 +20,6 @@
 </head>
 
 <body>
-<!-- Notifikasi mode desktop untuk pengguna HP -->
-<div class="desktop-notice" id="desktop-notice">
-  <i class="fas fa-desktop"></i>
-  Aktifkan mode desktop untuk tata letak yang lebih rapi
-  <button onclick="document.getElementById('desktop-notice').style.display='none'">
-    <i class="fas fa-times"></i>
-  </button>
-</div>
-
   <!-- ============================================================ -->
   <!-- NAVBAR -->
   <!-- Navigasi yang akan sticky (menempel) saat scroll ke bawah    -->
@@ -37,7 +28,6 @@
     <div class="nav-container">
 
       <!-- Logo / Nama di navbar -->
-      <!-- UBAH: Ganti teks "DevPortfolio" sesuai nama/brand kamu -->
       <a href="#hero" class="nav-logo">
         <span class="logo-bracket">&lt;</span>
         My Portfolio
@@ -87,22 +77,18 @@
     <div class="hero-content">
 
       <!-- Teks kecil di atas nama -->
-      <!-- UBAH: Sesuaikan teks sapaan -->
       <p class="hero-greeting">Hi, saya</p>
 
       <!-- Nama utama -->
-      <!-- UBAH: Ganti dengan nama lengkap kamu -->
       <h1 class="hero-name">Maulana <span class="highlight">Azhar</span></h1>
 
       <!-- Tagline dengan animasi pengetikan -->
-      <!-- UBAH: Array teks di script.js bagian "typingTexts" -->
       <p class="hero-tagline">
         Seorang <span class="typing-text" id="typing-text"></span>
         <span class="cursor">|</span>
       </p>
 
       <!-- Deskripsi singkat -->
-      <!-- UBAH: Sesuaikan deskripsi dirimu -->
       <p class="hero-desc">
         Informatics Engineering student with a growing interest in <strong>Cyber Security, Web Development, and programming.</strong> I enjoy learning how technology works, building projects independently, and turning what I learn into practical applications.
       </p>
@@ -117,7 +103,6 @@
       </div>
 
       <!-- Ikon sosial media -->
-      <!-- UBAH: Ganti href "#" dengan link sosial media kamu -->
       <div class="hero-socials">
         <a href="https://github.com/maulanaazharid" class="social-icon" target="_blank" title="GitHub">
           <i class="fab fa-github"></i>
@@ -138,8 +123,6 @@
     <!-- Foto profil hero -->
     <div class="hero-image">
       <div class="profile-frame">
-        <!-- UBAH: Ganti src dengan path foto profil kamu -->
-        <!-- Contoh: src="assets/profile/foto-profil.jpg" -->
         <img
           src="assets/logo.jpg"
           alt="Foto Profil"
@@ -173,7 +156,7 @@
 
       <!-- Judul section -->
       <div class="section-header" data-animate="fade-up">
-        <span class="section-tag">Kenal Lebih Dekat </span>
+        <span class="section-tag">Kenal Lebih Dekat</span>
         <h2 class="section-title">Tentang <span class="highlight">Saya</span></h2>
       </div>
 
@@ -182,7 +165,6 @@
         <!-- Foto about section -->
         <div class="about-image" data-animate="fade-right">
           <div class="about-img-wrapper">
-            <!-- UBAH: Ganti src dengan foto kamu -->
             <img
               src="assets/profile.jpg"
               alt="Tentang Saya"
@@ -203,7 +185,6 @@
 
         <!-- Teks about -->
         <div class="about-text" data-animate="fade-left">
-          <!-- UBAH: Ganti semua teks di bawah ini sesuai profilmu -->
           <h3 class="about-subtitle">Halo! Saya <span class="highlight">Maulana Azhar</span></h3>
 
           <p class="about-desc">
@@ -217,7 +198,6 @@
           </p>
           <!-- Detail info -->
           <ul class="about-info">
-            <!-- UBAH: Ganti semua nilai di bawah ini -->
             <li>
               <i class="fas fa-user"></i>
               <strong>Nama:</strong> Maulana Azhar
@@ -241,7 +221,6 @@
           </ul>
 
           <!-- Tombol download CV -->
-          <!-- UBAH: Ganti href dengan path CV kamu (assets/cv.pdf) -->
           <div class="about-buttons">
             <a href="assets/CV_Maulana_Azhar.pdf" class="btn btn-primary" download>
               <i class="fas fa-download"></i> Download CV
@@ -266,11 +245,8 @@
     <div class="container">
       <div class="stats-grid">
 
-        <!-- Kartu statistik akan di-generate dari script.js -->
-        <!-- Lihat variabel "statsData" di script.js untuk mengubah nilai -->
         <div class="stat-card" data-animate="fade-up" data-delay="0">
           <div class="stat-icon"><i class="fas fa-code"></i></div>
-          <!-- UBAH: data-target = angka akhir yang ditampilkan -->
           <div class="stat-number" data-target="7">0</div>
           <div class="stat-label">Total Project</div>
         </div>
@@ -289,7 +265,7 @@
 
         <div class="stat-card" data-animate="fade-up" data-delay="300">
           <div class="stat-icon"><i class="fab fa-youtube"></i></div>
-          <div class="stat-number" data-target="100+">0</div>
+          <div class="stat-number" data-target="100" data-suffix="+">0</div>
           <div class="stat-label">Konten Dibuat</div>
         </div>
 
@@ -301,7 +277,7 @@
 
   <!-- ============================================================ -->
   <!-- SECTION SKILL -->
-  <!-- Daftar kemampuan dengan progress bar animasi                 -->
+  <!-- Daftar kemampuan                                             -->
   <!-- ============================================================ -->
   <section class="skills section" id="skills">
     <div class="container">
@@ -317,8 +293,6 @@
       <div class="skills-grid">
 
         <!-- Kolom skill kiri -->
-        <!-- Data skill diambil dari script.js (skillsData) -->
-        <!-- Kartu skill akan otomatis di-render oleh JavaScript -->
         <div class="skills-column" id="skills-left" data-animate="fade-right"></div>
 
         <!-- Kolom skill kanan -->
@@ -329,7 +303,6 @@
       <!-- Kategori tool/teknologi tambahan -->
       <div class="tools-section" data-animate="fade-up">
         <h3 class="tools-title">Tools & Teknologi</h3>
-        <!-- Item tool diambil dari script.js (toolsData) -->
         <div class="tools-grid" id="tools-grid"></div>
       </div>
 
@@ -354,15 +327,11 @@
       </div>
 
       <!-- Tombol filter kategori -->
-      <!-- Kategori diambil otomatis dari data roject di script.js -->
       <div class="portfolio-filters" id="portfolio-filters" data-animate="fade-up">
-        <!-- Tombol filter akan di-render otomatis oleh JavaScript -->
       </div>
 
       <!-- Grid card project -->
-      <!-- Card project akan di-render otomatis oleh JavaScript dari data projects[] di script.js -->
       <div class="portfolio-grid" id="portfolio-grid">
-        <!-- Card project otomatis muncul di sini -->
       </div>
 
       <!-- Tombol Load More -->
@@ -388,13 +357,11 @@
         <span class="section-tag">Pencapaian</span>
         <h2 class="section-title">Sertifikat <span class="highlight">& Penghargaan</span></h2>
         <p class="section-desc">
-          sertifikat yang saya peroleh dari kegiatan akademik, pelatihan, dan pengembangan diri.
+          Sertifikat yang saya peroleh dari kegiatan akademik, pelatihan, dan pengembangan diri.
         </p>
       </div>
 
-      <!-- Grid sertifikat akan di-render dari data certificates[] di script.js -->
       <div class="certificates-grid" id="certificates-grid" data-animate="fade-up">
-        <!-- Card sertifikat otomatis muncul di sini -->
       </div>
 
     </div>
@@ -417,9 +384,7 @@
         </p>
       </div>
 
-      <!-- Timeline akan di-render dari data experience[] di script.js -->
       <div class="timeline" id="timeline" data-animate="fade-up">
-        <!-- Item timeline otomatis muncul di sini -->
       </div>
 
     </div>
@@ -448,7 +413,6 @@
         <div class="contact-info" data-animate="fade-right">
           <h3 class="contact-info-title">Informasi Kontak</h3>
 
-          <!-- UBAH: Sesuaikan semua info kontak di bawah ini -->
           <div class="contact-item">
             <div class="contact-icon"><i class="fas fa-envelope"></i></div>
             <div class="contact-detail">
@@ -461,7 +425,6 @@
             <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
             <div class="contact-detail">
               <span class="contact-label">WhatsApp</span>
-              <!-- UBAH: Ganti nomor WA dengan nomor kamu -->
               <a href="https://wa.me/62882020255414" class="contact-value" target="_blank">+62 882-0202-55414</a>
             </div>
           </div>
@@ -470,7 +433,6 @@
             <div class="contact-icon"><i class="fab fa-github"></i></div>
             <div class="contact-detail">
               <span class="contact-label">GitHub</span>
-              <!-- UBAH: Ganti dengan username GitHub kamu -->
               <a href="https://github.com/maulanaazharid" class="contact-value" target="_blank">github.com/maulanaazharid</a>
             </div>
           </div>
@@ -479,7 +441,6 @@
             <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
             <div class="contact-detail">
               <span class="contact-label">LinkedIn</span>
-              <!-- UBAH: Ganti dengan profil LinkedIn kamu -->
               <a href="https://linkedin.com/in/-maulana-azhar" class="contact-value" target="_blank">linkedin.com/in/-maulana-azhar</a>
             </div>
           </div>
@@ -494,7 +455,6 @@
 
         <!-- Form kontak kanan -->
         <div class="contact-form-wrapper" data-animate="fade-left">
-          <!-- Catatan: gunakan div, bukan form tag, untuk kompatibilitas -->
           <div class="contact-form" id="contact-form">
 
             <div class="form-group">
@@ -517,12 +477,10 @@
               <textarea id="message" rows="5" placeholder="Tulis pesanmu di sini..."></textarea>
             </div>
 
-            <!-- Tombol kirim (akan redirect ke WhatsApp atau mailto) -->
             <button class="btn btn-primary btn-full" id="send-btn" onclick="sendMessage()">
               <i class="fas fa-paper-plane"></i> Kirim Pesan
             </button>
 
-            <!-- Notifikasi sukses (tersembunyi secara default) -->
             <div class="form-success" id="form-success" style="display:none;">
               <i class="fas fa-check-circle"></i> Pesan berhasil dikirim! Saya akan segera membalas.
             </div>
@@ -538,22 +496,18 @@
 
   <!-- ============================================================ -->
   <!-- FOOTER -->
-  <!-- Bagian bawah website                                         -->
   <!-- ============================================================ -->
   <footer class="footer">
     <div class="container">
       <div class="footer-content">
 
-        <!-- Logo dan deskripsi singkat -->
         <div class="footer-brand">
           <a href="#hero" class="nav-logo">
             <span class="logo-bracket">&lt;</span>Lanz Nomercy<span class="logo-bracket">/&gt;</span>
           </a>
-          <!-- UBAH: Sesuaikan deskripsi singkat -->
           <p>Jangan berpikir untuk menjadi bintang, jadilah awan hitam yang menutupi para bintang.</p>
         </div>
 
-        <!-- Link navigasi footer -->
         <div class="footer-links">
           <h4>Navigasi</h4>
           <ul>
@@ -565,10 +519,8 @@
           </ul>
         </div>
 
-        <!-- Sosial media footer -->
         <div class="footer-social">
           <h4>Temukan Saya</h4>
-          <!-- UBAH: Ganti href dengan link sosmed kamu -->
           <div class="footer-socials">
             <a href="https://github.com/maulanaazharid" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
             <a href="https://www.linkedin.com/in/-maulana-azhar" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
@@ -579,7 +531,6 @@
 
       </div>
 
-      <!-- Copyright -->
       <div class="footer-bottom">
         <p>&copy; <span id="current-year"></span> Maulana Azhar. Designed &amp; Developed by <span class="highlight">Maulana Azhar</span>
         </p>
@@ -590,19 +541,13 @@
   <!-- END FOOTER -->
 
 
-  <!-- ============================================================ -->
   <!-- BACK TO TOP BUTTON -->
-  <!-- Tombol untuk kembali ke atas halaman                         -->
-  <!-- ============================================================ -->
   <button class="back-to-top" id="back-to-top" aria-label="Kembali ke atas" title="Kembali ke atas">
     <i class="fas fa-arrow-up"></i>
   </button>
 
 
-  <!-- ============================================================ -->
   <!-- MODAL GAMBAR -->
-  <!-- Lightbox untuk melihat gambar sertifikat lebih besar         -->
-  <!-- ============================================================ -->
   <div class="modal-overlay" id="modal-overlay" onclick="closeModal()">
     <div class="modal-content" onclick="event.stopPropagation()">
       <button class="modal-close" onclick="closeModal()">&times;</button>
