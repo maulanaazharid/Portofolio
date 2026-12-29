@@ -7,43 +7,46 @@
    DATA: Teks animasi ketik di Hero
    ================================================================ */
 const typingTexts = [
-  "Basic Python Programmer",
+  "Informatics Engineering Student",
   "Cyber Security Learner",
-  "Basic C++ Programmer",
-  "Online Sales",
+  "Python & C Programmer",
+  "Web Developer",
   "Content Creator",
-  "Freelancer"
+  "Online Sales"
 ];
 
 /* ================================================================
    DATA: Skill Box
    ================================================================ */
 const skillsData = [
-  { name:"HTML (Basic)",              icon:"fab fa-html5" },
-  { name:"CSS (Basic)",               icon:"fab fa-css3-alt" },
-  { name:"Python (Basic)",            icon:"fab fa-python" },
-  { name:"C++ (Basic)",               icon:"devicon-cplusplus-plain colored" },
+  { name:"HTML & CSS",                icon:"fab fa-html5" },
+  { name:"JavaScript (Basic)",        icon:"fab fa-js" },
+  { name:"Python",                    icon:"fab fa-python" },
+  { name:"C Programming",             icon:"devicon-c-plain colored" },
+  { name:"SQL / MariaDB",             icon:"fas fa-database" },
+  { name:"Linux & Bash Scripting",    icon:"fab fa-linux" },
+  { name:"Basic Cyber Security",      icon:"fas fa-shield-alt" },
   { name:"Website Deployment",        icon:"fab fa-dev" },
+  { name:"Git & GitHub",              icon:"fab fa-git-alt" },
   { name:"Problem Solving",           icon:"fas fa-brain" },
-  { name:"Customer Service",          icon:"fas fa-headset" },
-  { name:"GitHub",                    icon:"fab fa-git-alt" },
   { name:"Digital Content Creation",  icon:"fas fa-film" },
-  { name:"Basic UI/UX Design",        icon:"fab fa-figma" },
-  { name:"Basic Cyber Security",      icon:"fas fa-shield-alt" }
+  { name:"Customer Service",          icon:"fas fa-headset" }
 ];
 
 /* ================================================================
    DATA: Tools & Teknologi
    ================================================================ */
 const toolsData = [
-  { name:"Acode",      icon:"fab fa-autoprefixer" },
-  { name:"GitHub",     icon:"fab fa-github" },
-  { name:"Linux",      icon:"fab fa-linux" },
-  { name:"YouTube",    icon:"fab fa-youtube" },
-  { name:"Canva",      icon:"fas fa-palette" },
-  { name:"CodePen",    icon:"fab fa-codepen" },
-  { name:"ZArchiver",  icon:"fas fa-file" },
-  { name:"Apktool M",  icon:"fab fa-android" }
+  { name:"VS Code",       icon:"fas fa-code" },
+  { name:"GitHub",        icon:"fab fa-github" },
+  { name:"Linux (Ubuntu)",icon:"fab fa-linux" },
+  { name:"XAMPP / MariaDB",icon:"fas fa-database" },
+  { name:"VirtualBox",    icon:"fas fa-server" },
+  { name:"Termux",        icon:"fas fa-terminal" },
+  { name:"Acode",         icon:"fab fa-autoprefixer" },
+  { name:"Canva",         icon:"fas fa-palette" },
+  { name:"YouTube",       icon:"fab fa-youtube" },
+  { name:"CodePen",       icon:"fab fa-codepen" }
 ];
 
 /* ================================================================
@@ -179,14 +182,21 @@ const certificates = [
    ================================================================ */
 const experience = [
   {
-    year:"2023 - Sekarang",
+    year:"Agustus 2026 – Sekarang",
+    title:"D3 Teknik Informatika",
+    place:"Politeknik Negeri Banjarmasin (Jurusan Teknik Elektro)",
+    description:"Mahasiswa aktif yang mempelajari pemrograman C, Python, basis data relasional (SQL/MariaDB), pemrograman web, Linux CLI, Bash scripting, dan organisasi komputer.",
+    type:"education"
+  },
+  {
+    year:"2023 – Sekarang",
     title:"Penjualan Online (Mandiri)",
     place:"Online",
     description:"Mengelola penjualan produk digital melalui media sosial dan menangani lebih dari 700 transaksi pelanggan.",
     type:"work"
   },
   {
-    year:"2023 - Sekarang",
+    year:"2023 – Sekarang",
     title:"Content Creator",
     place:"YouTube Shorts - Channel Ravenshade MLBB",
     description:"Membuat dan mengelola konten digital dengan lebih dari 100 video yang telah dipublikasikan dan total penayangan mencapai sekitar 1.000.000 lebih.",
@@ -201,9 +211,9 @@ const experience = [
   },
   {
     year:"2022 – Sekarang",
-    title:"Pembelajaran Python",
-    place:"Self Learning",
-    description:"Mempelajari dasar-dasar Python dan menerapkannya pada berbagai proyek latihan untuk meningkatkan kemampuan pemrograman.",
+    title:"Pembelajaran Python & Cyber Security",
+    place:"Self Learning & Cisco Networking Academy",
+    description:"Mempelajari dasar-dasar Python, jaringan komputer, web reconnaissance, Linux CLI, dan keamanan siber secara mandiri.",
     type:"work"
   },
   {
