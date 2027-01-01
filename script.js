@@ -46,13 +46,21 @@ const toolsData = [
   { name:"Acode",         icon:"fab fa-autoprefixer" },
   { name:"Canva",         icon:"fas fa-palette" },
   { name:"YouTube",       icon:"fab fa-youtube" },
-  { name:"CodePen",       icon:"fab fa-codepen" }
+  { name:"CodePen",       icon:"fas fa-codepen" }
 ];
 
 /* ================================================================
    DATA: Project Portofolio
    ================================================================ */
 const projects = [
+  {
+    title:"JARVIS v0.6 — Local AI Assistant",
+    image:"assets/web-jarvis.jpg",
+    description:"Asisten AI pribadi 100% lokal dan gratis berbasis Python & Ollama (qwen2.5:1.5b, num_ctx=2048) untuk laptop Windows RAM 8 GB. Dilengkapi dashboard dark mode dengan monitor CPU/RAM real-time, RAG TF-IDF/keyword lokal, memori SQLite, otomatisasi ber-allowlist dengan konfirmasi Setujui/Tolak + audit log, serta analisis CSV/backtest MT5.",
+    category:"AI",
+    demo:"https://github.com/maulanaazharid/jarvis-local",
+    source:"https://github.com/maulanaazharid/jarvis-local"
+  },
   {
     title:"Website Toko Online Netraverse",
     image:"assets/web-netraverse.jpg",
